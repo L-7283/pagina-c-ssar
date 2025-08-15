@@ -1,0 +1,181 @@
+
+h1, h2, li{
+  font-family:serif;
+}
+
+p{
+  font-family: sans-serif;
+  text-align: justify;
+  line-height: 1.5;
+}
+
+a{
+  color: rgb(118, 179, 255);
+  text-decoration: none;
+}
+
+#container {
+  display: flex;
+  flex-direction: column; /* Empilha os elementos verticalmente */
+}
+
+header, footer {
+
+  padding: 10px;
+  text-align: center;
+}
+
+.main-content {
+  display: flex;
+  flex: 1; /*Permite que o conteúdo principal ocupe o espaço restante */
+}
+
+.menu{
+  position: fixed;
+  line-height: 2.0;
+  margin-top: -100;
+}
+
+
+.info{
+  border: solid 1px;
+}
+figure{
+  display: flex;
+}
+figcaption{
+  padding: 20px;
+}
+h4{
+  display: flex;
+ justify-content: center;
+  line-height: 1.5;
+
+}
+
+
+
+.column {
+  padding: 10px;
+  
+}
+
+.left {
+  flex: 2; /*Ajusta a largura da coluna esquerda */
+}
+
+.center {
+  flex: 5; /*Ajusta a largura da coluna central */
+}
+
+.right {
+  flex: 1; /*Ajusta a largura da coluna direita */
+}
+
+
+.figure2{
+  border: solid 1px;
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  background-color: rgb(238, 238, 238);
+  
+}
+
+.pra2 p{
+  width: 60%;
+}
+.pra2 {
+  display: flex;
+
+}
+
+
+.lupa{
+  margin-left: 20px;
+
+}
+
+.figure3{
+  border: solid 1px;
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  background-color: rgb(238, 238, 238);
+  
+}
+.pra3 p{
+  width: 80%;
+}
+.pra3 {
+  display: flex;
+
+}
+
+
+blockquote{
+  border-radius: solid 25px gray;
+  background-color: rgb(240, 240, 240);
+  width: 60%;
+  padding: 15px;
+}
+
+.bl2{
+  width: 90%;
+}
+
+.figure4{
+  border: solid 1px;
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  background-color: rgb(238, 238, 238);
+  
+}
+.pra4 p{
+  width: 80%;
+}
+.pra4 {
+  display: flex;
+
+}
+
+
+.figure5{
+  border: solid 1px;
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  background-color: rgb(238, 238, 238);
+  
+}
+.pra5 p{
+  width: 80%;
+}
+.pra5 {
+  display: flex;
+
+}
+
+
+.figure6{
+  border: solid 1px;
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  background-color: rgb(238, 238, 238);
+  
+}
+.pra6 p{
+  width: 80%;
+}
+.pra6 {
+  display: flex;
+
+}
+
+
+.referen{
+  column-count: 2;
+  column-gap: 30px;
+}
